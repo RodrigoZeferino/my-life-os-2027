@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#303a32">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="MY LIFE OS">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="assets/icon-192.png">
+<title>MY LIFE OS 2027</title>
+<style>
+:root{--forest:#303a32;--olive:#a9a68a;--sand:#e8ddc9;--cream:#f5efe5;--terra:#b77b61;--ink:#34342f;--muted:#77766d;--line:#e4ddd1;--card:#fffdf8;--bg:#f6f2eb;--good:#52775b;--shadow:0 8px 24px rgba(54,48,37,.07)}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;padding-bottom:calc(86px + env(safe-area-inset-bottom))}
+header{background:var(--forest);color:var(--cream);padding:calc(20px + env(safe-area-inset-top)) 20px 22px;border-radius:0 0 24px 24px}
+.top{display:flex;justify-content:space-between;align-items:center;font-size:12px;letter-spacing:2px;font-weight:700;color:#d9d1bf}
+h1{font-family:Georgia,serif;font-size:34px;line-height:1.05;margin:18px 0 8px;font-weight:500}header p{color:#ded8c9;margin:0;font-size:14px}
+main{max-width:760px;margin:auto;padding:18px 15px 28px}.section{display:none}.section.active{display:block}
+h2{font-family:Georgia,serif;font-size:25px;font-weight:500;margin:8px 0 6px}.sub{color:var(--muted);font-size:13px;margin:0 0 16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:17px;padding:16px;margin:12px 0;box-shadow:var(--shadow)}
+.quote{background:#e9e3d6;border-radius:18px;padding:18px;font-family:Georgia,serif;font-size:20px;line-height:1.35;color:#3b4438}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:10px}.tile{background:var(--card);border:1px solid var(--line);border-radius:15px;padding:14px;min-height:105px;text-align:left;color:var(--ink)}.tile b{display:block;margin-top:8px;font-size:14px}.tile small{color:var(--muted)}
+.statrow{display:grid;grid-template-columns:repeat(3,1fr);gap:9px}.stat{background:#fffdf8;border:1px solid var(--line);border-radius:14px;padding:12px}.stat strong{font:24px Georgia,serif;display:block}.stat small{font-size:11px;color:var(--muted)}
+.progress{height:8px;background:#e8e3d9;border-radius:10px;overflow:hidden;margin:8px 0}.progress span{display:block;height:100%;background:var(--good);width:0}
+button,.btn{border:0;border-radius:12px;padding:11px 14px;background:var(--forest);color:white;font-weight:650;font-size:13px;cursor:pointer}.secondary{background:#eee8dd;color:var(--ink)}.tiny{padding:7px 10px;font-size:12px}
+.pillar{display:flex;gap:11px;align-items:center}.emoji{font-size:24px}.pillar .grow{flex:1}.pillar small{display:block;color:var(--muted);margin-top:3px}
+.action{display:flex;gap:10px;align-items:flex-start;padding:10px 0;border-bottom:1px solid #eee9e0;font-size:13px;line-height:1.35}.action:last-child{border:0}.action input{width:19px;height:19px;accent-color:var(--good);flex:none;margin-top:1px}
+.mandala{display:grid;grid-template-columns:repeat(3,1fr);gap:5px;margin:14px 0}.mcell{background:#fffdf8;border:1px solid var(--line);border-radius:10px;padding:9px 5px;min-height:84px;font-size:11px;text-align:center;display:flex;flex-direction:column;justify-content:center;gap:4px}.mcell.center{background:var(--forest);color:var(--cream);font-weight:700}.mcell b{font-size:17px}.mcell small{color:var(--muted);font-size:10px}.mcell.center small{color:#ddd4c4}
+input[type=text],textarea,select{width:100%;border:1px solid var(--line);border-radius:10px;padding:11px;background:white;color:var(--ink);font:inherit;font-size:14px}textarea{min-height:70px;resize:vertical}.field{margin:10px 0}.field label{font-size:12px;color:var(--muted);display:block;margin-bottom:5px}
+nav{position:fixed;bottom:0;left:0;right:0;background:rgba(255,253,248,.96);backdrop-filter:blur(12px);border-top:1px solid var(--line);display:flex;justify-content:space-around;padding:8px 3px calc(8px + env(safe-area-inset-bottom));z-index:5}
+nav button{background:transparent;color:#716f66;padding:7px 5px;min-width:56px;font-size:10px;font-weight:600}nav button span{display:block;font-size:20px;margin-bottom:2px}nav button.active{color:var(--forest);background:#eee9df}
+.heroimg{width:100%;border-radius:14px;display:block;margin-top:12px}
+.pill{display:inline-block;background:#eee9df;border-radius:99px;padding:5px 9px;font-size:11px;color:#5d5b52}
+footer{text-align:center;color:var(--muted);font-size:11px;padding:20px}
+@media(min-width:650px){main{padding-top:25px}.grid2{grid-template-columns:repeat(4,1fr)}}
+</style>
+</head>
+<body>
+<header>
+ <div class="top"><span>PERSONAL EDITION</span><span>☀ 2027</span></div>
+ <h1>MY LIFE OS</h1>
+ <p>Crecer sin perder mi paz.</p>
+</header>
+<main>
+<section id="home" class="section active">
+ <div class="quote">“No quiero solamente lograr más cosas. Quiero disfrutar la vida que estoy construyendo.”</div>
+ <div class="card"><div class="top" style="color:#77766d;letter-spacing:1px">MI AÑO EN UNA MIRADA</div><div class="statrow" style="margin-top:12px">
+ <div class="stat"><strong id="doneCount">0/64</strong><small>Acciones</small></div>
+ <div class="stat"><strong id="pct">0%</strong><small>Avance general</small></div>
+ <div class="stat"><strong id="habitCount">0/8</strong><small>Hábitos activos</small></div>
+ </div><div class="progress"><span id="mainProgress"></span></div></div>
+ <h2>Tu espacio de vida</h2><p class="sub">Elige dónde quieres trabajar hoy.</p>
+ <div class="grid2">
+ <button class="tile" onclick="show('mandala')"><span class="emoji">🎯</span><b>Mandala Chart</b><small>8 pilares · 64 acciones</small></button>
+ <button class="tile" onclick="show('vision')"><span class="emoji">📸</span><b>Vision Board</b><small>La vida que quieres vivir</small></button>
+ <button class="tile" onclick="show('dashboard')"><span class="emoji">📊</span><b>Dashboard</b><small>Avances y prioridades</small></button>
+ <button class="tile" onclick="show('habits')"><span class="emoji">☀️</span><b>Hábitos</b><small>Constancia cotidiana</small></button>
+ </div>
+ <div class="card"><b>Mi foco de esta semana</b><div class="field"><textarea id="weeklyFocus" placeholder="Mis tres prioridades, lo importante y lo que no quiero olvidar..."></textarea></div><button onclick="saveFocus()">Guardar foco</button></div>
+</section>
+<section id="mandala" class="section">
+ <h2>Mandala Chart</h2><p class="sub">Tu misión central y ocho pilares. Toca un pilar para ver sus ocho acciones.</p>
+ <div class="card"><div class="mandala" id="mandalaGrid"></div></div>
+ <div id="pillarDetail"></div>
+</section>
+<section id="vision" class="section">
+ <h2>Vision Board</h2><p class="sub">Una colección de recordatorios visuales de la vida que estás construyendo.</p>
+ <div class="quote">CRECER SIN PERDER MI PAZ.</div>
+ <div id="visionImage"></div>
+ <div class="card"><h3 style="font-family:Georgia,serif;margin:0 0 8px">Mi vida ideal</h3><p class="sub">Mis escenas, lugares y sensaciones para 2027.</p><div id="visionList"></div><div class="field"><label>Agregar una imagen o idea (URL de imagen)</label><input id="visionUrl" type="text" placeholder="https://..."></div><div class="field"><label>¿Qué representa?</label><input id="visionCaption" type="text" placeholder="Ej. Viaje con mi novia"></div><button onclick="addVision()">Agregar a mi visión</button></div>
+</section>
+<section id="dashboard" class="section">
+ <h2>Dashboard</h2><p class="sub">Un vistazo honesto a tu progreso.</p>
+ <div class="card"><div class="statrow"><div class="stat"><strong id="dashDone">0</strong><small>Acciones hechas</small></div><div class="stat"><strong id="dashLeft">64</strong><small>Por trabajar</small></div><div class="stat"><strong id="dashRate">0%</strong><small>Completado</small></div></div></div>
+ <h2 style="font-size:20px">Progreso por pilar</h2><div id="pillarProgress"></div>
+ <div class="card"><h3 style="font-family:Georgia,serif;margin:0 0 8px">Peace Index</h3><p class="sub">¿Cómo estás viviendo, no solo cuánto estás logrando?</p><div id="peaceFields"></div><button onclick="savePeace()">Guardar evaluación</button><p id="peaceSaved" class="sub"></p></div>
+ <div class="card"><b>Revisión mensual</b><div class="field"><label>¿Qué salió bien?</label><textarea id="monthlyGood"></textarea></div><div class="field"><label>¿Qué quiero ajustar?</label><textarea id="monthlyAdjust"></textarea></div><button onclick="saveMonthly()">Guardar revisión</button></div>
+ <div class="card"><b>Respaldo de datos</b><p class="sub">Descarga una copia de tus avances para conservarlos.</p><button onclick="exportData()">Exportar respaldo JSON</button> <button class="secondary" onclick="document.getElementById('importFile').click()">Importar respaldo</button><input id="importFile" type="file" accept="application/json" hidden onchange="importData(event)"></div>
+</section>
+<section id="habits" class="section">
+ <h2>Hábitos y bienestar</h2><p class="sub">Marca lo que practicaste esta semana. Reinicia el registro cuando quieras, no automáticamente.</p>
+ <div class="card" id="habitList"></div>
+ <div class="card"><b>Mi pequeño recordatorio</b><p>La constancia no necesita perfección. Volver a empezar también cuenta.</p></div>
+</section>
+<footer>MY LIFE OS · Hecho para vivir mejor, no para vivir ocupado.</footer>
+</main>
+<nav>
+ <button class="active" data-tab="home" onclick="show('home')"><span>⌂</span>Inicio</button>
+ <button data-tab="mandala" onclick="show('mandala')"><span>🎯</span>Mandala</button>
+ <button data-tab="vision" onclick="show('vision')"><span>📸</span>Visión</button>
+ <button data-tab="dashboard" onclick="show('dashboard')"><span>▥</span>Dashboard</button>
+ <button data-tab="habits" onclick="show('habits')"><span>☀</span>Hábitos</button>
+</nav>
+<script>
+const pillars=[
+{e:"💼",n:"Carrera profesional",g:"Ser referente técnico y desarrollar liderazgo.",a:["Dominar los procesos técnicos críticos de mi área.","Estudiar semanalmente conceptos de reaseguro, SOX y procesos internos.","Documentar aprendizajes y procedimientos importantes.","Resolver problemas complejos y proponer soluciones.","Ser una persona de apoyo para otras áreas y compañeros.","Mejorar comunicación ejecutiva y presentación de ideas.","Impulsar al menos dos proyectos o mejoras de impacto durante el año.","Practicar mentoría, colaboración y liderazgo."]},
+{e:"🎓",n:"Educación",g:"Avanzar hacia la titulación e inglés completo.",a:["Definir calendario de tesis y examen con mi asesor.","Reservar bloques semanales para avanzar en la tesis.","Preparar un borrador completo y atender revisiones.","Organizar requisitos y trámites de titulación.","Completar los cuatro niveles restantes de inglés.","Practicar inglés al menos tres veces por semana.","Realizar simulacros y medir progreso de inglés.","Completar al menos dos cursos relevantes."]},
+{e:"💪",n:"Salud física",g:"Reducir grasa y mejorar condición física.",a:["Entrenar fuerza tres o cuatro veces por semana.","Incorporar cardio dos veces por semana.","Mantener alimentación equilibrada y sostenible.","Asegurar proteína y alimentos nutritivos de forma consistente.","Medir peso, cintura y progreso una vez al mes.","Mejorar gradualmente resistencia cardiovascular.","Establecer una rutina de sueño consistente.","Buscar valoración médica y seguimiento para la posible sinusitis."]},
+{e:"❤️",n:"Relaciones",g:"Dar y recibir amor con presencia y tiempo de calidad.",a:["Reservar una cita o actividad de calidad semanal con mi novia.","Planear actividades diferentes en pareja.","Expresar cariño y reconocimiento con frecuencia.","Conversar y escuchar sin distracciones.","Dedicar tiempo de calidad a mi mamá.","Organizar una actividad familiar al menos una vez al mes.","Mantener contacto con amistades importantes.","Expresar mis necesidades afectivas de forma clara."]},
+{e:"💰",n:"Finanzas",g:"Ordenar las finanzas y preparar la independencia.",a:["En enero, registrar saldos, ahorros y todas las deudas.","Construir un presupuesto mensual realista con sueldo neto.","Definir estrategia para liquidar el coche.","Priorizar tarjetas según tasa, saldo y costo financiero.","Revisar el fondo laboral de agosto y su monto neto.","Definir y proteger un fondo de emergencia.","Crear un fondo separado para independencia 2028.","Revisar finanzas una vez por semana."]},
+{e:"🌎",n:"Experiencias",g:"Vivir más experiencias y aprender cosas nuevas.",a:["Visitar al menos dos Pueblos Mágicos durante 2027.","Realizar un viaje grande: playa o Europa.","Crear un presupuesto para viajes y experiencias.","Inscribirme o practicar baile con regularidad.","Practicar un deporte de forma constante.","Conocer nuevos lugares dentro de México.","Planear escapadas y experiencias con mi novia.","Hacer al menos una actividad nueva cada trimestre."]},
+{e:"🧠",n:"Desarrollo personal",g:"Reducir la procrastinación y ejecutar con constancia.",a:["Implementar y mantener mi Personal OS.","Planear la semana cada domingo.","Elegir tres prioridades importantes cada día.","Usar bloques de concentración de 25 a 50 minutos.","Empezar tareas importantes con un primer paso pequeño.","Dividir proyectos grandes en tareas concretas.","Revisar avances y obstáculos cada viernes.","Reducir distracciones digitales durante trabajo y estudio."]},
+{e:"☀️",n:"Bienestar emocional",g:"Vivir con tranquilidad, disfrutar y cuidar mi paz.",a:["Reservar tiempo personal cada semana.","Disfrutar mi café y pequeños rituales sin prisa.","Mantener espacios de relajación y descanso.","Crear una transición entre trabajo y vida personal.","Conservar momentos de conexión con mi mamá.","Disfrutar actividades con mi novia sin distracciones.","Practicar límites saludables y decir no cuando sea necesario.","Evaluar mensualmente mi felicidad, energía y tranquilidad."]}
+];
+const habits=["Entrenamiento de fuerza","Cardio o deporte","Práctica de inglés","Avance de tesis","Planificación semanal","Revisión semanal","Tiempo de calidad en pareja","Tiempo personal y descanso"];
+const visionDefaults=["Ser una referencia técnica y un líder que ayuda.","Terminar la tesis y avanzar con el inglés.","Sentirme fuerte, saludable y con energía.","Compartir amor y tiempo de calidad con mi gente.","Preparar mi independencia con tranquilidad.","Visitar dos Pueblos Mágicos y hacer un gran viaje.","Actuar con disciplina y menos procrastinación.","Disfrutar un café, el gimnasio, mi mamá, mi novia y la calma."];
+let data={checks:{},habits:{},focus:"",peace:{},monthly:{},visions:[]};
+try{const raw=localStorage.getItem("myLifeOS2027");if(raw)data={...data,...JSON.parse(raw)}}catch(e){}
+function persist(){localStorage.setItem("myLifeOS2027",JSON.stringify(data));renderStats()}
+function show(id){document.querySelectorAll(".section").forEach(s=>s.classList.toggle("active",s.id===id));document.querySelectorAll("nav button").forEach(b=>b.classList.toggle("active",b.dataset.tab===id));window.scrollTo(0,0);if(id==="dashboard")renderDashboard();if(id==="mandala")renderMandala();if(id==="habits")renderHabits();if(id==="vision")renderVision()}
+function renderMandala(){let cells=[{e:"",n:"",g:""},{e:pillars[0].e,n:pillars[0].n,g:""} ,{e:pillars[1].e,n:pillars[1].n,g:""},{e:pillars[2].e,n:pillars[2].n,g:""},{center:true,e:"☀️",n:"MI MEJOR 2027",g:"Crecer sin perder mi paz."},{e:pillars[3].e,n:pillars[3].n,g:""},{e:pillars[4].e,n:pillars[4].n,g:""},{e:pillars[5].e,n:pillars[5].n,g:""},{e:pillars[6].e,n:pillars[6].n,g:""}];cells=[{e:pillars[0].e,n:pillars[0].n},{e:pillars[1].e,n:pillars[1].n},{e:pillars[2].e,n:pillars[2].n},{e:pillars[3].e,n:pillars[3].n},{center:true,e:"☀️",n:"MI MEJOR 2027",g:"Crecer sin perder mi paz."},{e:pillars[4].e,n:pillars[4].n},{e:pillars[5].e,n:pillars[5].n},{e:pillars[6].e,n:pillars[6].n},{e:pillars[7].e,n:pillars[7].n}];document.getElementById("mandalaGrid").innerHTML=cells.map((c,i)=>`<button class="mcell ${c.center?"center":""}" ${c.center?"":"onclick='openPillar("+i+")'"}>${c.e?`<b>${c.e}</b>`:""}${c.n}<small>${c.g|| (c.center?"":"Ver 8 acciones")}</small></button>`).join("");}
+function openPillar(i){const p=pillars[i];let done=p.a.filter((a,j)=>data.checks[i+"-"+j]).length;document.getElementById("pillarDetail").innerHTML=`<div class="card"><div class="pillar"><span class="emoji">${p.e}</span><div class="grow"><b>${p.n}</b><small>${p.g}</small></div><span class="pill">${done}/8</span></div><div class="progress"><span style="width:${done/8*100}%"></span></div>${p.a.map((a,j)=>`<label class="action"><input type="checkbox" ${data.checks[i+"-"+j]?"checked":""} onchange="toggleAction(${i},${j},this.checked)"><span>${a}</span></label>`).join("")}</div>`;document.getElementById("pillarDetail").scrollIntoView({behavior:"smooth",block:"start"})}
+function toggleAction(i,j,v){data.checks[i+"-"+j]=v;persist();openPillar(i);renderDashboard()}
+function totals(){let done=Object.values(data.checks).filter(Boolean).length;return {done,pct:Math.round(done/64*100)}}
+function renderStats(){let t=totals();document.getElementById("doneCount").textContent=t.done+"/64";document.getElementById("pct").textContent=t.pct+"%";document.getElementById("mainProgress").style.width=t.pct+"%";document.getElementById("dashDone").textContent=t.done;document.getElementById("dashLeft").textContent=64-t.done;document.getElementById("dashRate").textContent=t.pct+"%";document.getElementById("habitCount").textContent=Object.values(data.habits).filter(Boolean).length+"/8"}
+function renderDashboard(){renderStats();document.getElementById("pillarProgress").innerHTML=pillars.map((p,i)=>{let n=p.a.filter((a,j)=>data.checks[i+"-"+j]).length;return `<div class="card"><div class="pillar"><span class="emoji">${p.e}</span><div class="grow"><b>${p.n}</b><small>${n} de 8 acciones</small></div><b>${Math.round(n/8*100)}%</b></div><div class="progress"><span style="width:${n/8*100}%"></span></div></div>`}).join("");let labels=["Disfrute","Tiempo para mí","Relaciones","Descanso","Avance sin presión"];document.getElementById("peaceFields").innerHTML=labels.map((l,i)=>`<div class="field"><label>${l}</label><select id="peace${i}">${[1,2,3,4,5].map(n=>`<option value="${n}" ${data.peace[i]==n?"selected":""}>${n} / 5</option>`).join("")}</select></div>`).join("");document.getElementById("monthlyGood").value=data.monthly.good||"";document.getElementById("monthlyAdjust").value=data.monthly.adjust||""}
+function savePeace(){let o={};for(let i=0;i<5;i++)o[i]=document.getElementById("peace"+i).value;data.peace=o;persist();document.getElementById("peaceSaved").textContent="Evaluación guardada en este dispositivo."}
+function saveMonthly(){data.monthly={good:document.getElementById("monthlyGood").value,adjust:document.getElementById("monthlyAdjust").value};persist();alert("Revisión guardada.")}
+function renderHabits(){document.getElementById("habitList").innerHTML=habits.map((h,i)=>`<label class="action"><input type="checkbox" ${data.habits[i]?"checked":""} onchange="data.habits[${i}]=this.checked;persist()"><span>${h}</span></label>`).join("")}
+function renderVision(){document.getElementById("visionList").innerHTML=visionDefaults.map(x=>`<div class="action">✦ <span>${x}</span></div>`).join("")+(data.visions||[]).map((x,i)=>`<div class="action">✦ <span>${x.caption}${x.url?`<br><a href="${x.url}" target="_blank" rel="noopener">Ver imagen</a>`:""}</span><button class="secondary tiny" onclick="removeVision(${i})">Quitar</button></div>`).join("")}
+function addVision(){let url=document.getElementById("visionUrl").value.trim(),caption=document.getElementById("visionCaption").value.trim();if(!caption){alert("Escribe qué representa esta imagen.");return}data.visions=data.visions||[];data.visions.push({url,caption});persist();renderVision();document.getElementById("visionUrl").value="";document.getElementById("visionCaption").value=""}
+function removeVision(i){data.visions.splice(i,1);persist();renderVision()}
+function saveFocus(){data.focus=document.getElementById("weeklyFocus").value;persist();alert("Foco semanal guardado.")}
+function exportData(){let blob=new Blob([JSON.stringify(data,null,2)],{type:"application/json"}),a=document.createElement("a");a.href=URL.createObjectURL(blob);a.download="MY_LIFE_OS_2027_respaldo.json";a.click();URL.revokeObjectURL(a.href)}
+function importData(e){let f=e.target.files[0];if(!f)return;let r=new FileReader();r.onload=()=>{try{data={...data,...JSON.parse(r.result)};persist();renderDashboard();renderMandala();renderHabits();renderVision();alert("Respaldo importado.")}catch(err){alert("No pude leer ese respaldo.")}};r.readAsText(f)}
+document.getElementById("weeklyFocus").value=data.focus||"";renderMandala();renderStats();renderHabits();renderVision();
+if("serviceWorker" in navigator && location.protocol.startsWith("http"))navigator.serviceWorker.register("sw.js").catch(()=>{});
+</script>
+</body></html>
